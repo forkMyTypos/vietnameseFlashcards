@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Vietnamese sentence lessons</title>
+<meta name="description" content="50 sentence lessons, 1000 sentences in all — each built from the words of one lesson, with tones and English."/>
+<link rel="canonical" href="https://vietnamese.inaflash.cards/sentences/lessons/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Vietnamese sentence lessons"/>
+<meta property="og:description" content="50 sentence lessons, 1000 sentences in all — each built from the words of one lesson, with tones and English."/>
+<meta property="og:url" content="https://vietnamese.inaflash.cards/sentences/lessons/"/>
+<meta property="og:site_name" content="Vietnamese.inaflash"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="Vietnamese sentence lessons"/>
+<meta name="twitter:description" content="50 sentence lessons, 1000 sentences in all — each built from the words of one lesson, with tones and English."/>
+<meta name="theme-color" content="#0d0d14"/>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" href="/icon.svg" type="image/svg+xml"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<link rel="stylesheet" href="../../style.css?v=998c8d03"/>
+<meta name="robots" content="noindex"/>
+</head>
+<body class="shell" data-root="../.." data-kind="sentences" data-lang="vi">
+<div class="page">
+  <nav class="rail" id="rail" aria-label="Site">
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mainmenu">&#9776;</button>
+    <div class="mainmenu" id="mainmenu">
+      <div class="mm-head">Menu</div>
+      <button class="mm" id="mm-lessons" aria-pressed="true"><span class="i">&#9776;</span><span class="t">Hide the lessons</span></button>
+      <button class="mm" id="mm-progress"><span class="i">&#9684;</span><span class="t">My progress</span></button>
+      <button class="mm" id="mm-pics" aria-pressed="true"><span class="i">&#127748;</span><span class="t">Pictures on</span></button>
+      <button class="mm" id="mm-theme" aria-pressed="false"><span class="i">&#9680;</span><span class="t">Light mode</span></button>
+      <button class="mm" id="mm-show"><span class="i">&#9881;</span><span class="t">What to show</span></button>
+      <div class="mm-row" id="mm-text"><span class="i">A</span><span class="t">Text size</span><span class="fsc"><button type="button" data-fs="-1" aria-label="Smaller text">&#8722;</button><span class="fsnow">100%</span><button type="button" data-fs="1" aria-label="Bigger text">+</button></span></div>
+      <button class="mm" id="mm-backup"><span class="i">&#10515;</span><span class="t">Back up &amp; restore</span></button>
+      <button class="mm" id="mm-guide"><span class="i">?</span><span class="t">Guide</span></button>
+      <details class="mm-more" id="mm-more"><summary class="mm"><span class="i">&#8943;</span><span class="t">More settings</span></summary>
+      <button class="mm" id="mm-build"><span class="i">&#10010;</span><span class="t">Build a course</span></button>
+      <label class="mm mm-check" title="Load this page's sounds in the background so they play at once"><input type="checkbox" id="mm-preload"><span class="t">Preload sounds</span></label>
+      <label class="mm mm-check" title="Save the sounds in this browser so they play at once, even offline"><input type="checkbox" id="mm-keep"><span class="t">Keep sounds on this device</span></label>
+      <div class="mm-keep" id="keepbox" hidden><div class="mm-keepmsg" id="keepmsg" role="status" aria-live="polite"></div><div class="mm-keepbar" id="keepbar" hidden><i></i></div><div class="mm-keepbtns"><button type="button" class="mm-mini" id="keep-all">Keep every lesson</button><button type="button" class="mm-mini" id="keep-clear" hidden>Remove kept sounds</button></div></div>
+      <label class="mm mm-check" title="At the last word, › and → go on into the next lesson"><input type="checkbox" id="mm-autonext"><span class="t">Auto-start next lesson</span></label>
+      <button class="mm" id="mm-edit" aria-pressed="false"><span class="i">&#9998;</span><span class="t">Edit this course</span></button>
+      <button class="mm" id="mm-myedits"><span class="i">&#9112;</span><span class="t">My changes</span></button>
+      <button class="mm" id="mm-reset" title="Column widths, the card's place and size, what is on each side of it, and the number of wrong answers"><span class="i">&#10226;</span><span class="t">Reset the layout</span></button>
+      <button class="mm" id="mm-about"><span class="i">&#9432;</span><span class="t">About</span></button>
+      <a class="mm" href="https://vietnamese.inaflash.cards/privacy/"><span class="i">&#167;</span><span class="t">Privacy</span></a>
+      </details>
+    </div>
+  </nav>
+<aside class="menu">
+  <div class="mhead">
+    <a class="brand" href="https://vietnamese.inaflash.cards/"><span class="bolt">⚡</span> Vietnamese.inaflash</a>
+    <button type="button" class="mcollapse" id="menu-collapse" aria-label="Collapse the menu" title="Collapse the menu">◨</button>
+  </div>
+  <div class="find"><input id="find" type="search" placeholder="Search lessons or words" aria-label="Search lessons and words" autocomplete="off"/></div>
+  <nav id="nav">
+    <a class="mcont mtoday" id="m-today" href="#" hidden><span class="ck">Today’s session</span><span class="ct"><span class="ctt"></span></span><span class="cs"></span></a>
+    <a class="mcont" id="m-cont" href="#" hidden><span class="ck">Continue where you left off</span><span class="ct"><span class="ctt"></span><span class="ctn"></span></span><span class="cs"></span><span class="cbar" aria-hidden="true"><i></i></span></a>
+    <div class="mtiles">
+    <a class="item big tile" id="m-all" href="https://vietnamese.inaflash.cards/lessons/" data-title="all lessons"><span class="lb">All lessons</span><span class="n" data-fill="all"></span></a>
+    <a class="item tile" id="m-recent" href="#" hidden data-title="recently viewed"><span class="lb">Recent</span><span class="n"></span></a>
+    <a class="item tile" id="m-fav" href="#" hidden data-title="favourites"><span class="lb">Favourites</span><span class="n"></span></a>
+    </div>
+    <div class="mcourses" id="m-courses">
+      <div class="mch"><span>My lessons</span><button type="button" class="mnew" id="m-newsec" title="New folder">+ Folder</button></div>
+      <div class="mclist" id="m-clist"></div>
+    </div>
+    <div class="grp course" data-grp>The course</div>
+    <div class="mtabs" data-grp role="tablist" aria-label="Which lessons"><button type="button" role="tab" data-side="w" aria-selected="false">Word lessons<small>building blocks</small></button><button type="button" role="tab" data-side="s" aria-selected="true" class="on">Sentence lessons<small>what you can build</small></button></div>
+    <div class="mlist" data-list="w" hidden>
+    <div class="catwrap" data-cat="c-crash-course" data-name="Crash Course">
+      <div class="catline">
+        <button type="button" class="catx" aria-expanded="false" title="Show the lessons in Crash Course">+</button>
+  <a class="item cat" href="https://vietnamese.inaflash.cards/c-crash-course/" data-title="crash course"><span class="lb">Crash Course</span><span class="n" data-fill="cat:c-crash-course"></span></a>
+      </div>
+      <div class="catbox" hidden></div>
+    </div>
+    <div class="catwrap" data-cat="c-everyday-core" data-name="Everyday Core">
+      <div class="catline">
+        <button type="button" class="catx" aria-expanded="false" title="Show the lessons in Everyday Core">+</button>
+  <a class="item cat" href="https://vietnamese.inaflash.cards/c-everyday-core/" data-title="everyday core"><span class="lb">Everyday Core</span><span class="n" data-fill="cat:c-everyday-core"></span></a>
+      </div>
+      <div class="catbox" hidden></div>
+    </div>
+    </div>
+    <div class="mlist" data-list="s">
+    <div class="catwrap" data-cat="s:c-crash-course" data-name="Crash Course">
+      <div class="catline">
+        <button type="button" class="catx" aria-expanded="false" title="Show the sentence lessons in Crash Course">+</button>
+  <a class="item cat" href="https://vietnamese.inaflash.cards/sentences/c-crash-course/" data-title="crash course"><span class="lb">Crash Course</span><span class="n" data-fill="scat:c-crash-course"></span></a>
+      </div>
+      <div class="catbox" hidden></div>
+    </div>
+    <div class="catwrap" data-cat="s:c-everyday-core" data-name="Everyday Core">
+      <div class="catline">
+        <button type="button" class="catx" aria-expanded="false" title="Show the sentence lessons in Everyday Core">+</button>
+  <a class="item cat" href="https://vietnamese.inaflash.cards/sentences/c-everyday-core/" data-title="everyday core"><span class="lb">Everyday Core</span><span class="n" data-fill="scat:c-everyday-core"></span></a>
+      </div>
+      <div class="catbox" hidden></div>
+    </div>
+      <div class="mnote">More appear as lessons reach 10 approved sentences.</div>
+    </div>
+    <div class="mhint">Press and hold a lesson to keep it in My lessons.</div>
+    <div class="grp" data-grp>Explore</div>
+    <a class="item also" href="https://vietnamese.inaflash.cards/" data-title="home"><span class="lb">Home</span></a>
+    <a class="item also" id="m-prob" href="https://vietnamese.inaflash.cards/problems/" data-title="problem words"><span class="lb">Problem words<span class="sub">the ones you are working on</span></span><span class="n" data-fill="prob"></span></a>
+    <a class="item also" href="https://vietnamese.inaflash.cards/start/" data-title="start here"><span class="lb">Start here<span class="sub">how the course works</span></span></a>
+    <a class="item also" href="https://vietnamese.inaflash.cards/words/" data-title="all words"><span class="lb">All words<span class="sub">every word, A–Z</span></span></a>
+    <a class="item also" href="https://vietnamese.inaflash.cards/sentences/" data-title="sentences"><span class="lb">Sentences<span class="sub">1108 to read through</span></span></a>
+    <a class="item also" href="https://vietnamese.inaflash.cards/conversations/" data-title="dialogues"><span class="lb">Dialogues<span class="sub">18 short conversations, two voices</span></span></a>
+    <a class="item also" href="https://vietnamese.inaflash.cards/tones/" data-title="tones"><span class="lb">Tones<span class="sub">33 pairs that differ only by tone</span></span></a>
+    <a class="item also" href="https://vietnamese.inaflash.cards/alphabet/" data-title="the alphabet"><span class="lb">The alphabet<span class="sub">23 consonants and the vowels</span></span></a>
+    <a class="item also" href="https://inaflash.cards" data-title="in a flash"><span class="lb">In a Flash<span class="sub">the free flashcard app behind this course</span></span></a>
+    <div class="hits" id="hits" hidden></div>
+    <div class="none" id="nohits" hidden>Nothing matches.</div>
+  </nav>
+  <div class="where">
+    <div class="wk">Lesson navigation</div>
+    <div class="wnav start">
+      <div class="wmid">
+        <div class="wlab">Start here</div>
+        <div class="wnow"><span class="pn" data-fill="first"></span>Greetings and politeness</div>
+        <div class="wsub" data-fill="all-n"></div>
+      </div>
+      <a class="step nx" href="https://vietnamese.inaflash.cards/sentences/001-greetings-and-politeness/" title="Greetings and politeness" data-title="greetings and politeness"><span class="ch" aria-hidden="true">›</span><span class="k">Start</span></a>
+    </div>
+  </div>
+  <div class="mgrip" id="mgrip" role="separator" aria-orientation="vertical" tabindex="0" aria-label="Resize the menu" title="Drag to resize · double-click to reset"></div>
+</aside>
+<div class="scrim" id="scrim"></div>
+  <div class="slider">
+    <div class="name"><a href="https://vietnamese.inaflash.cards/">Learn Vietnamese with Flashcards</a> / Sentence lessons</div>
+  </div>
+  <div class="wide">
+    <h1 style="font-size:26px;color:var(--bright);line-height:1.25">Vietnamese sentence lessons</h1>
+    <p class="lead">50 sentence lessons, 1000 sentences in all — each built from the words of one lesson, with tones and English.</p>
+    <div class="pswitch"><a class="" href="https://vietnamese.inaflash.cards/lessons/">Word lessons<small>building blocks</small></a><a class="on" href="https://vietnamese.inaflash.cards/sentences/lessons/">Sentence lessons<small>what you can build</small></a></div>
+    <h2 class="sec-h">Crash Course</h2>
+    <ul class="lesson-list"><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/001-greetings-and-politeness/"><span class="num">01</span><span class="meta"><span class="lt">Greetings and politeness</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/002-introducing-yourself/"><span class="num">02</span><span class="meta"><span class="lt">Introducing yourself</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/003-numbers/"><span class="num">03</span><span class="meta"><span class="lt">Numbers</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/004-asking-questions/"><span class="num">04</span><span class="meta"><span class="lt">Asking questions</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/005-food-and-drink/"><span class="num">05</span><span class="meta"><span class="lt">Food and drink</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/006-ordering-food/"><span class="num">06</span><span class="meta"><span class="lt">Ordering food</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/007-shopping/"><span class="num">07</span><span class="meta"><span class="lt">Shopping</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/008-getting-around/"><span class="num">08</span><span class="meta"><span class="lt">Getting around</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/009-finding-your-way/"><span class="num">09</span><span class="meta"><span class="lt">Finding your way</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/010-hotels/"><span class="num">10</span><span class="meta"><span class="lt">Hotels</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/011-everyday-wants/"><span class="num">11</span><span class="meta"><span class="lt">Everyday wants</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/012-getting-help/"><span class="num">12</span><span class="meta"><span class="lt">Getting help</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/013-emergencies/"><span class="num">13</span><span class="meta"><span class="lt">Emergencies</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/014-understanding-everyday-speech/"><span class="num">14</span><span class="meta"><span class="lt">Understanding everyday speech</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/015-time-and-plans/"><span class="num">15</span><span class="meta"><span class="lt">Time and plans</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/016-phone-and-internet/"><span class="num">16</span><span class="meta"><span class="lt">Phone and internet</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/017-the-beach/"><span class="num">17</span><span class="meta"><span class="lt">The beach</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/018-transport-problems/"><span class="num">18</span><span class="meta"><span class="lt">Transport problems</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li></ul>
+    <h2 class="sec-h">Everyday Core</h2>
+    <ul class="lesson-list"><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/019-family/"><span class="num">19</span><span class="meta"><span class="lt">Family</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/020-describing-people/"><span class="num">20</span><span class="meta"><span class="lt">Describing people</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/021-body/"><span class="num">21</span><span class="meta"><span class="lt">Body</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/022-health/"><span class="num">22</span><span class="meta"><span class="lt">Health</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/023-feelings/"><span class="num">23</span><span class="meta"><span class="lt">Feelings</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/024-clothes/"><span class="num">24</span><span class="meta"><span class="lt">Clothes</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/025-the-house/"><span class="num">25</span><span class="meta"><span class="lt">The house</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/026-the-kitchen/"><span class="num">26</span><span class="meta"><span class="lt">The kitchen</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/027-fruit-and-vegetables/"><span class="num">27</span><span class="meta"><span class="lt">Fruit and vegetables</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/028-meat-and-fish/"><span class="num">28</span><span class="meta"><span class="lt">Meat and fish</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/029-drinks/"><span class="num">29</span><span class="meta"><span class="lt">Drinks</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/030-daily-routine/"><span class="num">30</span><span class="meta"><span class="lt">Daily routine</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/031-weather/"><span class="num">31</span><span class="meta"><span class="lt">Weather</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/032-days-and-seasons/"><span class="num">32</span><span class="meta"><span class="lt">Days and seasons</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/033-animals/"><span class="num">33</span><span class="meta"><span class="lt">Animals</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/034-nature/"><span class="num">34</span><span class="meta"><span class="lt">Nature</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/035-colours-and-shapes/"><span class="num">35</span><span class="meta"><span class="lt">Colours and shapes</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/036-city-places/"><span class="num">36</span><span class="meta"><span class="lt">City places</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/037-transport/"><span class="num">37</span><span class="meta"><span class="lt">Transport</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/038-position-words/"><span class="num">38</span><span class="meta"><span class="lt">Position words</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/039-everyday-actions-1/"><span class="num">39</span><span class="meta"><span class="lt">Everyday actions 1</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/040-everyday-actions-2/"><span class="num">40</span><span class="meta"><span class="lt">Everyday actions 2</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/041-school/"><span class="num">41</span><span class="meta"><span class="lt">School</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/042-work/"><span class="num">42</span><span class="meta"><span class="lt">Work</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/043-money/"><span class="num">43</span><span class="meta"><span class="lt">Money</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/044-phone-and-computer/"><span class="num">44</span><span class="meta"><span class="lt">Phone and computer</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/045-hobbies/"><span class="num">45</span><span class="meta"><span class="lt">Hobbies</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/046-sport/"><span class="num">46</span><span class="meta"><span class="lt">Sport</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/047-describing-things/"><span class="num">47</span><span class="meta"><span class="lt">Describing things</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/048-joining-words/"><span class="num">48</span><span class="meta"><span class="lt">Joining words</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/049-small-words/"><span class="num">49</span><span class="meta"><span class="lt">Small words</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li><li><a class="lesson-link" href="https://vietnamese.inaflash.cards/sentences/050-opinions-and-plans/"><span class="num">50</span><span class="meta"><span class="lt">Opinions and plans</span><span class="ld">20 sentences &middot; beginner</span></span><span class="go">&rarr;</span></a></li></ul>
+  </div>
+</div>
+<script src="../../shell.js?v=24b136f0"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Vietnamese sentence lessons","description":"50 sentence lessons, 1000 sentences in all — each built from the words of one lesson, with tones and English.","url":"https://vietnamese.inaflash.cards/sentences/lessons/","isPartOf":{"@type":"Course","name":"Learn Vietnamese with Flashcards","url":"https://vietnamese.inaflash.cards/"}}</script></body></html>
